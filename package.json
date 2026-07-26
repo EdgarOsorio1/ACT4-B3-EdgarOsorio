@@ -1,0 +1,16 @@
+{
+  "name": "act4-b3-edgarosorio",
+  "version": "1.0.0",
+  "description": "Consumo de API pública y persistencia en JSON con manejo asíncrono de errores",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "author": "Edgar Osorio",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.23.1",
+    "typescript": "^5.7.2"
+  }
+}
