@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nombre": "Refrigeradora Familiar",
+        "tipo": "Refrigeradora",
+        "marca": "LG",
+        "garantiaMeses": 24,
+        "voltaje": "110V"
+    },
+    {
+        "id": 2,
+        "nombre": "Lavadora Automática",
+        "tipo": "Lavadora",
+        "marca": "Samsung",
+        "garantiaMeses": 12,
+        "voltaje": "220V"
+    }
+]

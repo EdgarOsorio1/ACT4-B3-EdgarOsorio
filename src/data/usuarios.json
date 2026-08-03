@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nombre": "Alejandro",
+        "apellido": "Max",
+        "edad": 21,
+        "correo": "a@gmail.com",
+        "contrasena": 123,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 2,
+        "nombre": "six",
+        "apellido": "seven",
+        "edad": 18,
+        "correo": "jijija@gmail.com",
+        "contrasena": 12,
+        "rol": "USUARIO",
+        "estado": "ACTIVO"
+    }
+]

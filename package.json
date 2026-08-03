@@ -1,16 +1,26 @@
 {
-  "name": "act4-b3-edgarosorio",
+  "name": "EjercicioCrudEO",
   "version": "1.0.0",
-  "description": "Consumo de API pública y persistencia en JSON con manejo asíncrono de errores",
+  "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tsx src/index.ts"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx src/index.ts",
+    "server": "tsx src/server/app.ts"
   },
-  "author": "Edgar Osorio",
+  "keywords": [],
+  "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^22.10.2",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.2",
+    "@types/prompt-sync": "^4.2.3",
+    "ts-node": "^10.9.2",
     "tsx": "^4.23.1",
-    "typescript": "^5.7.2"
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "prompt-sync": "^4.2.0"
   }
 }

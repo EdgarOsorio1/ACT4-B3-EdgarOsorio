@@ -1,17 +1,17 @@
 {
   "compilerOptions": {
-    "rootDir": "./src",
-    "outDir": "./dist",
-    "module": "commonjs",
-    "moduleResolution": "node",
-    "target": "es2020",
-    "lib": ["es2020"],
-    "types": ["node"],
-    "strict": true,
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
     "esModuleInterop": true,
-    "skipLibCheck": true,
-    "isolatedModules": true,
-    "moduleDetection": "force"
+    "strict": true,
+    "types": [
+      "node"
+    ],
+    "outDir": "./dist",
+    "rootDir": "./src"
   },
-  "include": ["src/**/*"]
+  "include": [
+    "src/**/*.ts"
+  ]
 }

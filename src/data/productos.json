@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Teclado",
+        "descripcion": "Teclado de membrana",
+        "precio": 10.99,
+        "cantidad": 5
+    },
+    {
+        "id": 2,
+        "nombre": "Mouse Logitech G",
+        "descripcion": "Mouse perfecto para gaming",
+        "precio": 289.99,
+        "cantidad": 19
+    },
+    {
+        "id": 4,
+        "nombre": "Hola",
+        "descripcion": "Hola",
+        "precio": 12,
+        "cantidad": 2
+    }
+]
